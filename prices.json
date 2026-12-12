@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-11 02:20",
+  "updatedAt": "2026-12-12 02:10",
   "usdJpy": 161.2,
   "trusts": {},
   "stocks": {
     "CRWD": {
-      "price": 37812.68,
-      "prevClose": 41465.48
+      "price": 37301.68,
+      "prevClose": 39714.84
     },
     "AAPL": {
-      "price": 55038.52,
-      "prevClose": 57072.86
+      "price": 54590.38,
+      "prevClose": 56785.92
     },
     "TSLA": {
-      "price": 56076.64,
-      "prevClose": 58789.64
+      "price": 56286.2,
+      "prevClose": 56262.02
     },
     "XOM": {
-      "price": 25954.81,
-      "prevClose": 26233.69
+      "price": 24589.45,
+      "prevClose": 26325.57
     },
     "MMM": {
-      "price": 29734.95,
-      "prevClose": 30868.19
+      "price": 30071.86,
+      "prevClose": 31068.08
     },
     "MO": {
-      "price": 12463.98,
-      "prevClose": 12726.74
+      "price": 12156.09,
+      "prevClose": 12663.87
     },
     "MSFT": {
-      "price": 71185.92,
-      "prevClose": 76873.06
+      "price": 70913.49,
+      "prevClose": 73811.87
     },
     "JPM": {
-      "price": 48872.62,
-      "prevClose": 50218.64
+      "price": 48827.48,
+      "prevClose": 50405.63
     },
     "DHR": {
-      "price": 35810.58,
-      "prevClose": 37981.94
+      "price": 35846.04,
+      "prevClose": 37180.78
     },
     "OKTA": {
-      "price": 31640.34,
-      "prevClose": 36023.36
+      "price": 31514.6,
+      "prevClose": 33619.87
     },
     "COST": {
-      "price": 171890.78,
-      "prevClose": 175040.63
+      "price": 169079.46,
+      "prevClose": 174297.5
     },
     "WMT": {
-      "price": 20088.74,
-      "prevClose": 20361.17
+      "price": 20016.2,
+      "prevClose": 20346.66
     },
     "NVDA": {
-      "price": 20241.88,
-      "prevClose": 20933.43
+      "price": 20557.84,
+      "prevClose": 21410.58
     },
     "UNH": {
-      "price": 55778.42,
-      "prevClose": 58286.7
+      "price": 55080.43,
+      "prevClose": 57980.42
     },
     "CVX": {
-      "price": 33864.9,
-      "prevClose": 34246.94
+      "price": 31993.36,
+      "prevClose": 34234.04
     },
     "TGT": {
-      "price": 26596.39,
-      "prevClose": 27997.22
+      "price": 26485.16,
+      "prevClose": 27689.32
     },
     "DIS": {
-      "price": 21344.49,
-      "prevClose": 21450.88
+      "price": 21230.04,
+      "prevClose": 21467.0
     },
     "PEP": {
-      "price": 21628.2,
-      "prevClose": 22100.52
+      "price": 21595.96,
+      "prevClose": 21997.35
     },
     "KO": {
-      "price": 15343.02,
-      "prevClose": 15644.46
+      "price": 15181.82,
+      "prevClose": 15488.1
     },
     "BFLY": {
-      "price": 920.45,
-      "prevClose": 984.93
+      "price": 896.27,
+      "prevClose": 936.57
     },
     "QS": {
-      "price": 443.3,
-      "prevClose": 459.42
+      "price": 440.08,
+      "prevClose": 470.7
     },
     "JOBY": {
-      "price": 565.81,
-      "prevClose": 599.66
+      "price": 591.6,
+      "prevClose": 594.83
     },
     "SBSW": {
-      "price": 1287.99,
-      "prevClose": 1379.87
+      "price": 1286.38,
+      "prevClose": 1452.41
     },
     "ALT": {
-      "price": 233.74,
-      "prevClose": 228.1
+      "price": 225.68,
+      "prevClose": 232.13
     },
     "RXRX": {
-      "price": 457.0,
+      "price": 449.75,
       "prevClose": 502.94
     },
     "MP": {
-      "price": 5849.95,
-      "prevClose": 5875.74
+      "price": 5679.08,
+      "prevClose": 6243.28
     },
     "CHPT": {
-      "price": 1292.82,
-      "prevClose": 1200.94
+      "price": 1349.24,
+      "prevClose": 1278.32
     }
   }
 }
